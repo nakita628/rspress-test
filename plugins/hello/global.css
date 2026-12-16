@@ -1,0 +1,20 @@
+:root {
+  --rp-c-brand: #e8590c;
+  --rp-c-brand-dark: #d9480f;
+  --rp-c-brand-darker: #bf4000;
+  --rp-c-brand-light: #f76707;
+  --rp-c-brand-lighter: #fd7e14;
+}
+
+.hello-toast {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  z-index: 100;
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-size: 12px;
+  color: #fff;
+  background: var(--rp-c-brand);
+  box-shadow: 0 4px 12px rgb(0 0 0 / 20%);
+}

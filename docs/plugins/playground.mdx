@@ -1,0 +1,19 @@
+# Playground
+
+[`@rspress/plugin-playground`](https://rspress.rs/plugin/official-plugins/playground) はブラウザ上でコードを編集しながら実行できます。
+
+```tsx playground
+import { useState } from 'react'
+
+function App() {
+  const [text, setText] = useState('Rspress')
+  return (
+    <div>
+      <input value={text} onChange={(e) => setText(e.target.value)} />
+      <p>Hello, {text}!</p>
+    </div>
+  )
+}
+
+export default App
+```

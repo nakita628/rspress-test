@@ -1,0 +1,14 @@
+# 自作プラグイン
+
+`plugins/hello/index.ts` にあるローカルプラグインです。
+
+| フック | やっていること |
+| - | - |
+| `globalUIComponents` | 右下のトーストを全ページに注入 (props 付き) |
+| `globalStyles` | ブランドカラーをオレンジに変更 |
+| `builderConfig` | `__BUILD_TIME__` をビルド時定数として注入 |
+| `addPages` | [ファイル無しのページ](/plugins/generated) を追加 |
+| `afterBuild` | ビルド後にログ出力 |
+
+```ts file="<root>/plugins/hello/index.ts"
+```

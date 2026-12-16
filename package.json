@@ -1,0 +1,27 @@
+{
+  "name": "rspress-test",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@11.7.0",
+  "scripts": {
+    "dev": "rspress dev",
+    "build": "rspress build",
+    "preview": "rspress preview",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@rspress/core": "^2.2.0",
+    "@rspress/plugin-playground": "^2.2.0",
+    "@rspress/plugin-preview": "^2.2.0",
+    "@rspress/plugin-twoslash": "^2.2.0",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "rspress-plugin-file-tree": "^1.0.7",
+    "rspress-plugin-katex": "^1.0.1",
+    "rspress-plugin-mermaid": "^2.0.0",
+    "rspress-plugin-reading-time": "^1.0.2",
+    "typescript": "^6.0.3"
+  }
+}

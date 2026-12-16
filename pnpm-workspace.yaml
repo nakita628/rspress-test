@@ -1,0 +1,2 @@
+# 親ディレクトリ (takibi) の pnpm workspace から独立させるためのファイル
+packages: []

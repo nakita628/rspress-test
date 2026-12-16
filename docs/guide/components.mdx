@@ -1,0 +1,50 @@
+import { Badge, PackageManagerTabs, Steps, Tab, Tabs } from '@rspress/core/theme'
+
+# 組み込みコンポーネント
+
+MDX から `@rspress/core/theme` のコンポーネントを import して使えます。
+
+## Badge
+
+<Badge text="info" type="info" /> <Badge text="warning" type="warning" /> <Badge text="danger" type="danger" />
+
+## PackageManagerTabs
+
+<PackageManagerTabs command="add -D @rspress/core" />
+
+## Tabs
+
+<Tabs>
+  <Tab label="TypeScript">
+
+```ts
+const n: number = 1
+```
+
+  </Tab>
+  <Tab label="JavaScript">
+
+```js
+const n = 1
+```
+
+  </Tab>
+</Tabs>
+
+## Steps
+
+<Steps>
+
+### インストール
+
+`pnpm add -D @rspress/core`
+
+### ドキュメントを書く
+
+`docs/index.md` を作成
+
+### 起動
+
+`pnpm dev`
+
+</Steps>

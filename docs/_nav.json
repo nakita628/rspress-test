@@ -1,0 +1,4 @@
+[
+  { "text": "ガイド", "link": "/guide/markdown", "activeMatch": "/guide/" },
+  { "text": "プラグイン", "link": "/plugins/mermaid", "activeMatch": "/plugins/" }
+]

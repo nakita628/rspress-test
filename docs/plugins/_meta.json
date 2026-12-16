@@ -1,0 +1,12 @@
+[
+  { "type": "section-header", "label": "コミュニティ" },
+  "mermaid",
+  "katex",
+  "file-tree",
+  { "type": "section-header", "label": "公式" },
+  "preview",
+  "playground",
+  "twoslash",
+  { "type": "section-header", "label": "自作" },
+  "custom"
+]

@@ -1,0 +1,24 @@
+# Preview
+
+[`@rspress/plugin-preview`](https://rspress.rs/plugin/official-plugins/preview) は `preview` を付けたコードブロックをその場で描画します (`.mdx` のみ)。
+
+## インライン
+
+```tsx preview
+import { useState } from 'react'
+
+export default function App() {
+  const [count, setCount] = useState(0)
+  return (
+    <div style={{ textAlign: 'center' }}>
+      <p>count: {count}</p>
+      <button onClick={() => setCount(count + 1)}>+1</button>
+    </div>
+  )
+}
+```
+
+## 外部ファイル
+
+```tsx file="./_demo.tsx" preview
+```
