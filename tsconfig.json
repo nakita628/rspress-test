@@ -10,5 +10,5 @@
     "skipLibCheck": true,
     "noEmit": true
   },
-  "include": ["rspress.config.ts", "docs", "plugins", "components"]
+  "include": ["rspress.config.ts", "docs", "plugins", "components", "theme", "lib"]
 }

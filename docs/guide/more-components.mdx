@@ -1,0 +1,41 @@
+import { CodeBlockRuntime, PageTab, PageTabs, Prompt, SourceCode } from '@rspress/core/theme'
+
+# 組み込みコンポーネント 2
+
+<PageTabs>
+<PageTab label="Prompt">
+
+## Prompt
+
+AI エージェントに渡す指示を、コピーボタン付きで表示します。
+
+<Prompt
+  title="このサイトにページを追加する"
+  description="コーディングエージェントにそのまま渡せます。"
+  prompt={`docs/lab/ に新しい MDX ページを追加してください。
+1. components/ に React コンポーネントを作る
+2. docs/lab/<name>.mdx から import する
+3. docs/lab/_meta.json に追加する
+4. pnpm build が通ることを確認する`}
+/>
+
+</PageTab>
+<PageTab label="CodeBlockRuntime">
+
+## CodeBlockRuntime
+
+実行時に文字列からコードブロックを描画します。
+
+<CodeBlockRuntime lang="ts" title="runtime.ts" code={`const now = '${'ビルド時ではなく実行時にハイライト'}'\nconsole.log(now)`} />
+
+</PageTab>
+<PageTab label="SourceCode">
+
+## SourceCode
+
+リポジトリ上のソースへのリンクです。
+
+<SourceCode href="https://github.com/nakita628/rspress-test/blob/main/rspress.config.ts" />
+
+</PageTab>
+</PageTabs>

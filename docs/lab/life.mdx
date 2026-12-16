@@ -1,0 +1,16 @@
+---
+title: ライフゲーム
+---
+
+import { Life } from '../../components/Life'
+
+# ライフゲーム
+
+セルをクリックすると生死が反転します。色はテーマのブランドカラー (`--rp-c-brand`) を読んでいます。
+
+<Life />
+
+:::tip SSG との付き合い方
+初期盤面を `Math.random()` で作ると、ビルド時の HTML とブラウザの初回描画が食い違います (hydration mismatch)。
+そこで初期値は空にしておき、`useEffect` の中で乱数を入れています。
+:::

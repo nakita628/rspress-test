@@ -1,0 +1,14 @@
+[
+  "index",
+  { "type": "section-header", "label": "遊び" },
+  "bonfire",
+  "life",
+  "mermaid-live",
+  { "type": "section-header", "label": "ランタイム API" },
+  "hooks",
+  "site-stats",
+  "webmcp",
+  { "type": "file", "name": "tsx-route", "label": "TSX で書いたページ" },
+  { "type": "section-header", "label": "Markdown 拡張" },
+  "auto-embed"
+]

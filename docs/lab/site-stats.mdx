@@ -1,0 +1,16 @@
+---
+title: サイト統計
+---
+
+import { SiteStats } from '../../components/SiteStats'
+
+# サイト統計
+
+自作プラグイン `plugins/site-info` がビルド時に集めた情報です。ビルド全体の情報は仮想モジュール `virtual-build-info`、ページごとの文字数は `extendPageData` で足した値を `usePages()` から読んでいます。
+
+<SiteStats />
+
+## 仕組み
+
+```ts file="<root>/plugins/site-info/index.ts"
+```

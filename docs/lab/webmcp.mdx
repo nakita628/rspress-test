@@ -1,0 +1,15 @@
+---
+title: WebMCP ツール
+---
+
+import { WebMcpDemo } from '../../components/WebMcpDemo'
+
+# WebMCP ツール
+
+Rspress 2.1 以降は [WebMCP](https://rspress.rs/guide/basic/webmcp) に対応していて、ブラウザ上の AI エージェントがサイトの検索や閲覧をツールとして呼べます。
+`useWebMcp` を使うと独自のツールも足せます。ここでは「サイコロを振る」ツール `rspress_test_roll_dice` を登録しています。
+
+<WebMcpDemo />
+
+```tsx file="<root>/components/WebMcpDemo.tsx"
+```
