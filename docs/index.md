@@ -30,4 +30,7 @@ features:
   - title: 自作プラグイン
     details: globalUIComponents / addPages / define を使ったローカルプラグイン
     link: /plugins/custom
+  - title: スライド
+    details: Speaker Deck のスライドを MDX コンポーネントで埋め込み
+    link: /slides/
 ---

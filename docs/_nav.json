@@ -1,4 +1,5 @@
 [
   { "text": "ガイド", "link": "/guide/markdown", "activeMatch": "/guide/" },
-  { "text": "プラグイン", "link": "/plugins/mermaid", "activeMatch": "/plugins/" }
+  { "text": "プラグイン", "link": "/plugins/mermaid", "activeMatch": "/plugins/" },
+  { "text": "スライド", "link": "/slides/", "activeMatch": "/slides/" }
 ]

@@ -34,6 +34,7 @@ pnpm typecheck
 | 公式 | `@rspress/plugin-playground` | `/plugins/playground` | Monaco を積むのでバンドルが大きくなる |
 | 公式 | `@rspress/plugin-twoslash` | `/plugins/twoslash` | TypeScript 5.5–6 が必要 (7 は不可) |
 | 自作 | `plugins/hello` | `/plugins/custom` | `globalUIComponents` / `globalStyles` / `builderConfig` / `addPages` / `afterBuild` |
+| 自作 | `components/SpeakerDeck.tsx` | `/slides/` | Speaker Deck の埋め込み。`id` は oEmbed (`https://speakerdeck.com/oembed.json?url=<スライドURL>`) の `/player/<id>` |
 
 ## ハマりどころ
 
